@@ -1,0 +1,6 @@
+{
+  "name": "arXiv 论文批量下载器",
+  "description": "基于康奈尔大学 arXiv 论文库的 AI 论文批量搜索与下载工具，支持日期筛选、关键词搜索及多镜像极速下载。采用苹果风格磨砂玻璃设计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
